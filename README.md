@@ -1,8 +1,6 @@
 <a href="https://ivangonzalez.pages.dev">
-  <img src="https://ivangonzalez.pages.dev/og-es.png" alt="Iván González — Desarrollador Full Stack" width="100%" />
+  <img src="banner.png" alt="Iván González — Desarrollador Full Stack" width="100%" />
 </a>
-
-Desarrollador Full Stack en Granada. Construyo aplicaciones a medida para pymes y negocios locales, de la idea a producción.
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=aaffb5" alt="TypeScript" />
